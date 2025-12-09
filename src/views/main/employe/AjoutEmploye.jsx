@@ -42,7 +42,7 @@ const EmployeeFormModal = ({
             <Col md={4}>
               <Form.Group className="mb-3">
                 <Form.Label>Nom complet</Form.Label>
-                <Form.Controll
+                <Form.Control
                   type="text"
                   name="name"
                   value={formData.name}

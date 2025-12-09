@@ -22,7 +22,6 @@ const Header = ({ currentUser }) => {
         <img src={logo} alt="Logo" width="100" height="120" className="me-3" />
         <h4 className="m-0 fw-bold" style={{ color: '#38ADF8', fontSize:'Uppercase' }}>
                 Gestion de Ressources Humaines 
-
         </h4>
       </div>
 
